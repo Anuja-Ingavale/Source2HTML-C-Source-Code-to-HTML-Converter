@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<title>sode2html</title>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body style="background-color:lightgrey;">
+<pre>
+<span class="preprocess_dir">#include </span><span class="header_file">&lt;stdio.h&gt;</span>
+<span class="preprocess_dir">#include </span><span class="header_file">&lt;stdlib.h&gt;</span>
+
+<span class="preprocess_dir">#define </span>MAX <span class="numeric_constant">100</span>
+
+<span class="reserved_key1">int</span> main<span class="symbol">(</span><span class="symbol">)</span>
+<span class="symbol">{</span>
+    <span class="reserved_key1">int</span> a = <span class="numeric_constant">10</span><span class="symbol">,</span> b = <span class="numeric_constant">20</span><span class="symbol">;</span>
+    <span class="reserved_key1">float</span> result = <span class="numeric_constant">15.5</span><span class="symbol">;</span>
+    <span class="reserved_key1">char</span> ch = <span class="ascii_char">'A'</span><span class="symbol">;</span>
+
+    <span class="comment">// Single line comment
+</span>    <span class="comment">/* Multi-line
+       comment */</span>
+
+    printf<span class="symbol">(</span><span class="string">"Hello World</span><span class="escape_sequence">\n</span><span class="string">"</span><span class="symbol">)</span><span class="symbol">;</span>
+    printf<span class="symbol">(</span><span class="string">"Name:</span><span class="escape_sequence">\t</span><span class="string">Anuja"</span><span class="symbol">)</span><span class="symbol">;</span>
+    printf<span class="symbol">(</span><span class="string">"He said: </span><span class="escape_sequence">\"</span><span class="string">Welcome!</span><span class="escape_sequence">\"</span><span class="string">"</span><span class="symbol">)</span><span class="symbol">;</span>
+    printf<span class="symbol">(</span><span class="string">"Path: C:</span><span class="escape_sequence">\\</span><span class="string">Program Files"</span><span class="symbol">)</span><span class="symbol">;</span>
+
+    <span class="reserved_key2">if</span> <span class="symbol">(</span>a < b && b > <span class="numeric_constant">0</span><span class="symbol">)</span>
+    <span class="symbol">{</span>
+        printf<span class="symbol">(</span><span class="string">"A is smaller</span><span class="escape_sequence">\n</span><span class="string">"</span><span class="symbol">)</span><span class="symbol">;</span>
+    <span class="symbol">}</span>
+    <span class="reserved_key2">else</span>
+    <span class="symbol">{</span>
+        printf<span class="symbol">(</span><span class="string">"A is greater</span><span class="escape_sequence">\n</span><span class="string">"</span><span class="symbol">)</span><span class="symbol">;</span>
+    <span class="symbol">}</span>
+
+    <span class="reserved_key2">for</span> <span class="symbol">(</span><span class="reserved_key1">int</span> i = <span class="numeric_constant">0</span><span class="symbol">;</span> i < <span class="numeric_constant">5</span><span class="symbol">;</span> i++<span class="symbol">)</span>
+    <span class="symbol">{</span>
+        printf<span class="symbol">(</span><span class="string">"Value = %d</span><span class="escape_sequence">\n</span><span class="string">"</span><span class="symbol">,</span> i<span class="symbol">)</span><span class="symbol">;</span>
+    <span class="symbol">}</span>
+
+    <span class="reserved_key2">while</span> <span class="symbol">(</span>a > <span class="numeric_constant">0</span><span class="symbol">)</span>
+    <span class="symbol">{</span>
+        a--<span class="symbol">;</span>
+    <span class="symbol">}</span>
+
+    <span class="reserved_key2">switch</span> <span class="symbol">(</span>ch<span class="symbol">)</span>
+    <span class="symbol">{</span>
+        <span class="reserved_key2">case</span> <span class="ascii_char">'A'</span><span class="symbol">:</span>
+            printf<span class="symbol">(</span><span class="string">"Character A</span><span class="escape_sequence">\n</span><span class="string">"</span><span class="symbol">)</span><span class="symbol">;</span>
+            <span class="reserved_key2">break</span><span class="symbol">;</span>
+
+        <span class="reserved_key2">default</span><span class="symbol">:</span>
+            printf<span class="symbol">(</span><span class="string">"Other character</span><span class="escape_sequence">\n</span><span class="string">"</span><span class="symbol">)</span><span class="symbol">;</span>
+    <span class="symbol">}</span>
+
+    result = <span class="symbol">(</span><span class="reserved_key1">float</span><span class="symbol">)</span>a / b<span class="symbol">;</span>
+
+    printf<span class="symbol">(</span><span class="string">"Result = %.2f</span><span class="escape_sequence">\n</span><span class="string">"</span><span class="symbol">,</span> result<span class="symbol">)</span><span class="symbol">;</span>
+
+    <span class="reserved_key2">return</span> <span class="numeric_constant">0</span><span class="symbol">;</span>
+<span class="symbol">}</span></pre>
+</body>
+</html>
